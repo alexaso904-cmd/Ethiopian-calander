@@ -1,0 +1,5 @@
+{
+  "name": "Ethiopian Calendar",
+  "description": "A beautiful and functional Ethiopian (Ge'ez) calendar with Gregorian conversion, holiday markers, and a 13-month view.",
+  "requestFramePermissions": []
+}
